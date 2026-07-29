@@ -14,11 +14,11 @@
     "@js-joda/locale": "^4.15.3",
     "@playwright/test": "^1.58.0",
     "@types/node": "^25.1.0",
-    "eslint": "^9.39.2",
+    "eslint": "^10.8.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-playwright": "^2.5.1",
     "prettier": "^3.8.1",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.55.0"
+    "typescript-eslint": "^8.65.0"
   }
 }
